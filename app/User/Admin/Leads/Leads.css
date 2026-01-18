@@ -1,0 +1,163 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page Layout */
+.lead-page {
+  padding: 30px;
+  background: #f4f6f9;
+  min-height: 100vh;
+}
+
+/* Header */
+.lead-header {
+  background: linear-gradient(135deg, #1d4350);
+  color: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.lead-header h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.lead-header span {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Form */
+.lead-form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 30px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  flex-wrap: wrap;
+}
+
+.lead-form input,
+.lead-form select {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+  min-width: 240px;
+}
+
+.lead-form input:focus,
+.lead-form select:focus {
+  border-color: #a43931;
+  box-shadow: 0 0 0 2px rgba(164, 57, 49, 0.25);
+}
+
+.lead-form button {
+  padding: 12px 22px;
+  background: linear-gradient(135deg, #1d4350, #a43931);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.lead-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(164, 57, 49, 0.4);
+}
+
+/* Table */
+.lead-table {
+  width: 100%;
+  background: #fff;
+  border-radius: 12px;
+  border-collapse: collapse;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.lead-table thead {
+  background: #1d4350;
+  color: #fff;
+}
+
+.lead-table th,
+.lead-table td {
+  padding: 14px 16px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.lead-table th {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+.lead-table tbody tr {
+  border-bottom: 1px solid #eee;
+  transition: 0.3s;
+}
+
+.lead-table tbody tr:hover {
+  background: #fdf1f0;
+}
+
+/* Empty Row */
+.lead-table td[colspan="4"] {
+  text-align: center;
+  padding: 25px;
+  color: #777;
+  font-size: 15px;
+}
+
+/* Delete Button */
+.delete-btn {
+  padding: 8px 16px;
+  background: linear-gradient(135deg, #b31217, #e52d27);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(229, 45, 39, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .lead-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .lead-form input,
+  .lead-form select,
+  .lead-form button {
+    width: 100%;
+  }
+
+  .lead-header h2 {
+    font-size: 22px;
+  }
+}

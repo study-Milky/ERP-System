@@ -1,0 +1,64 @@
+.restriction-page {
+  padding: 40px;
+  background: #f4f7fb;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Card */
+.restriction-card {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Left Side */
+.restriction-left {
+  flex: 1;
+  background: #1d4350;
+  padding: 40px;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+.restriction-left h2 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+/* Right Side */
+.restriction-right {
+  flex: 1;
+  background: #1d4350;
+  padding: 40px;
+  color: white;
+  border-left: 2px solid rgba(255, 255, 255, 0.4);
+}
+
+.restriction-right h3 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.restriction-right p {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .restriction-card {
+    flex-direction: column;
+  }
+
+  .restriction-right {
+    border-left: none;
+    border-top: 2px solid rgba(255, 255, 255, 0.4);
+  }
+}

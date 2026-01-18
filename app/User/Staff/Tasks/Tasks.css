@@ -1,0 +1,70 @@
+.task-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Header like your image */
+.task-header {
+  display: flex;
+  background: #1c9ab7;
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.task-header .left,
+.task-header .right {
+  padding: 15px;
+  width: 50%;
+  border-right: 2px solid white;
+}
+
+.task-header .right {
+  border-right: none;
+}
+
+/* Add Task */
+.add-task {
+  margin: 20px 0;
+  display: flex;
+  gap: 10px;
+}
+
+.add-task input {
+  padding: 10px;
+  flex: 1;
+  font-size: 16px;
+}
+
+.add-task button {
+  padding: 10px 20px;
+  background: #1c9ab7;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+th {
+  background: #f4f4f4;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+}

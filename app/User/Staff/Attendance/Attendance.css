@@ -1,0 +1,66 @@
+.attendance-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Header like image */
+.attendance-header {
+  display: flex;
+  background: #1c9ab7;
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.attendance-header .left,
+.attendance-header .right {
+  padding: 15px;
+  width: 50%;
+  border-right: 2px solid white;
+}
+
+.attendance-header .right {
+  border-right: none;
+}
+
+/* Punch buttons */
+.punch-section {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.punch-in {
+  background: green;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.punch-out {
+  background: red;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+th {
+  background: #f4f4f4;
+}
+

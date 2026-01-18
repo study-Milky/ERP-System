@@ -1,0 +1,135 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main Container */
+.sale {
+  margin: 40px auto;
+  padding: 30px;
+  background: #f9fbfd;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+.sale h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #283048;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* Inputs */
+.saleinput,
+.saleselect,
+.salearea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.saleinput:focus,
+.saleselect:focus,
+.salearea:focus {
+  outline: none;
+  border-color: #283048;
+  box-shadow: 0 0 0 2px rgba(40, 48, 72, 0.2);
+}
+
+/* Textarea */
+.salearea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* Button */
+.salebtn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg,#1d4350);
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+.salebtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(40, 48, 72, 0.4);
+}
+
+/* Sales List */
+.salelist {
+  margin-top: 35px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.salelist h3 {
+  margin-bottom: 15px;
+  color: #283048;
+  font-size: 20px;
+}
+
+/* List */
+.salelist ul {
+  list-style: none;
+}
+
+.sale-item {
+  padding: 15px;
+  border-radius: 10px;
+  background: #f4f6fa;
+  margin-bottom: 12px;
+  position: relative;
+  transition: 0.3s;
+}
+
+.sale-item:hover {
+  background: #eef2f8;
+}
+
+/* Delete Button */
+.deletebtn {
+  margin-top: 10px;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #e74c3c;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.deletebtn:hover {
+  background: #c0392b;
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .sale {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .sale h2 {
+    font-size: 22px;
+  }
+}
