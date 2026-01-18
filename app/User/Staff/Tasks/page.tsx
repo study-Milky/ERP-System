@@ -1,13 +1,19 @@
-'use client';
+"use client";
 
 import { useState, useEffect } from "react";
 import "./Tasks.css";
 import { defaultTasks } from "../../../Data/Data";
 
+type Task = {
+  id: number;
+  title: string;
+  status: string;
+};
+
 export default function TasksPage() {
 
-  const [tasks, setTasks] = useState([]);
-  const [title, setTitle] = useState("");
+  const [tasks, setTasks] = useState<Task[]>([]);
+  const [title, setTitle] = useState<string>("");
 
   // Load from localStorage when page opens
   useEffect(() => {
@@ -17,7 +23,7 @@ export default function TasksPage() {
       if (savedTasks) {
         setTasks(JSON.parse(savedTasks));
       } else {
-        setTasks(defaultTasks);
+        setTasks([...defaultTasks]);
         localStorage.setItem("tasks", JSON.stringify(defaultTasks));
       }
     }
@@ -34,9 +40,9 @@ export default function TasksPage() {
   const addTask = () => {
     if (!title.trim()) return;
 
-    const newTask = {
+    const newTask: Task = {
       id: Date.now(),
-      title,
+      title: title,
       status: "Pending"
     };
 
@@ -47,8 +53,8 @@ export default function TasksPage() {
     setTitle("");
   };
 
-  // Update status
-  const updateStatus = (id, status) => {
+  // ✅ FIXED updateStatus
+  const updateStatus = (id: number, status: string) => {
     const updated = tasks.map(task =>
       task.id === id ? { ...task, status } : task
     );
@@ -57,8 +63,8 @@ export default function TasksPage() {
     localStorage.setItem("tasks", JSON.stringify(updated));
   };
 
-  // Delete task
-  const deleteTask = (id) => {
+  // ✅ FIXED deleteTask
+  const deleteTask = (id: number) => {
     const updated = tasks.filter(task => task.id !== id);
 
     setTasks(updated);
@@ -68,13 +74,11 @@ export default function TasksPage() {
   return (
     <div className="task-container">
 
-      {/* Header */}
       <div className="task-header">
         <div className="left">Tasks</div>
         <div className="right">Task view & status update</div>
       </div>
 
-      {/* Add Task */}
       <div className="add-task">
         <input
           type="text"
@@ -85,7 +89,6 @@ export default function TasksPage() {
         <button onClick={addTask}>Add Task</button>
       </div>
 
-      {/* Task List */}
       <table>
         <thead>
           <tr>
@@ -107,9 +110,9 @@ export default function TasksPage() {
                   value={task.status}
                   onChange={(e) => updateStatus(task.id, e.target.value)}
                 >
-                  <option>Pending</option>
-                  <option>In Progress</option>
-                  <option>Done</option>
+                  <option value="Pending">Pending</option>
+                  <option value="In Progress">In Progress</option>
+                  <option value="Done">Done</option>
                 </select>
               </td>
 
@@ -129,4 +132,3 @@ export default function TasksPage() {
     </div>
   );
 }
- 
